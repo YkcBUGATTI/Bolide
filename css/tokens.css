@@ -1,0 +1,85 @@
+/* ==========================================================================
+   Bugatti Bolide · Flagship Design Tokens
+   Nocturne Carbon (#000000) · Gallery Alabaster (#FFFFFF / #F6F7F9)
+   Restrained French Racing Blue (#2E6FE8 / #5B8FF9) · Bugatti Typography
+   ========================================================================== */
+
+@font-face {
+  font-family: 'BUGATTI Display';
+  src: url('../fonts/bugatti-display-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BUGATTI Text';
+  src: url('../fonts/bugatti-text-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BUGATTI Text';
+  src: url('../fonts/bugatti-text-700.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BUGATTI Mono';
+  src: url('../fonts/bugatti-mono-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Dark Polarity · Nocturne Carbon */
+  --bg-dark: #000000;
+  --bg-dark-elev: #080A0F;
+  --ink-light: #FFFFFF;
+  --ink-light-dim: rgba(255, 255, 255, 0.70);
+  --ink-light-muted: rgba(255, 255, 255, 0.45);
+  --line-dark: rgba(255, 255, 255, 0.14);
+  --line-dark-strong: rgba(255, 255, 255, 0.34);
+
+  /* Light Polarity · Pure Wind-Tunnel Gallery */
+  --bg-light: #FFFFFF;
+  --bg-light-soft: #F5F6F8;
+  --ink-dark: #0A0C10;
+  --ink-dark-dim: rgba(10, 12, 16, 0.72);
+  --ink-dark-muted: rgba(10, 12, 16, 0.48);
+  --line-light: rgba(10, 12, 16, 0.13);
+  --line-light-strong: rgba(10, 12, 16, 0.34);
+
+  /* Active Defaults (Dark) */
+  --bg: var(--bg-dark);
+  --ink: var(--ink-light);
+  --ink-dim: var(--ink-light-dim);
+  --ink-muted: var(--ink-light-muted);
+  --line: var(--line-dark);
+  --line-strong: var(--line-dark-strong);
+
+  /* Restrained French Racing Blue & Carbon Thermal */
+  --french-blue: #3A7BFF;
+  --french-blue-ink: #6CA0FF;
+  --ruby: #C42034;
+
+  /* Typography */
+  --font-display: 'BUGATTI Display', 'BUGATTI Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-serif-cn: 'BUGATTI Display', 'Noto Serif SC', 'Songti SC', 'STSong', 'PingFang SC', serif;
+  --font-body: 'BUGATTI Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-mono: 'BUGATTI Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  /* Layout Rhythm */
+  --wrap-max: 1320px;
+  --gutter: clamp(24px, 5vw, 80px);
+  --section-pad: clamp(88px, 12vh, 160px);
+
+  /* Motion */
+  --ease-cinema: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+}
